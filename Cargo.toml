@@ -19,7 +19,7 @@ chacha20poly1305 = "0.11.0"
 clap = { version = "4.6.1", features = ["derive"] }
 image = "0.25.10"
 rand = "0.10.2"
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 yn = "0.1.1"
 zeroize = "1.9.0"
 
